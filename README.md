@@ -25,11 +25,6 @@ The system runs in a loop and automatically switches between these states every 
   * `CCR1` → controls the pulse width
 * By changing this value, we control the motor speed:
 
-| State        | CCR1 Value | Behavior      |
-| ------------ | ---------- | ------------- |
-| High speed   | Max value  | Full speed    |
-| Medium speed | Mid value  | Reduced speed |
-| Stop         | 0          | Motor OFF     |
 TIM1->CCR1 = 99 or 65535;   // 100% full speed
 TIM1->CCR1 = 50 or 30000;   // 50% reduced speed
 TIM1->CCR1 = 0;    // 0% motor off 
