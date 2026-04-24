@@ -30,7 +30,7 @@ TIM1->CCR1 = 50 or 30000;   // 50% reduced speed
 TIM1->CCR1 = 0;    // 0% motor off 
  Hardware used :
 
-* STM32 microcontroller (e.g. STM32F103 / STM32F0)
+* STM32 microcontroller (STM32F030c8t6)
 * DC motor
 * Motor driver (L293D / L298N recommended)
 * External power supply
